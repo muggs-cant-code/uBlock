@@ -60,3 +60,6 @@ youtube.com##yt-video-attributes-section-view-model
 
 ! Remove "YouTube Playables"
 youtube.com##ytd-rich-section-renderer.ytd-rich-grid-renderer.style-scope:nth-of-type(2)
+youtube.com###title-text > .ytd-rich-shelf-renderer.style-scope.yt-simple-endpoint > .ytd-rich-shelf-renderer.style-scope
+youtube.com###contents-container > .ytd-rich-shelf-renderer.style-scope
+youtube.com###content > .ytd-rich-section-renderer.style-scope
