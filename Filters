@@ -63,3 +63,7 @@ youtube.com##ytd-rich-section-renderer.ytd-rich-grid-renderer.style-scope:nth-of
 youtube.com###title-text > .ytd-rich-shelf-renderer.style-scope.yt-simple-endpoint > .ytd-rich-shelf-renderer.style-scope
 youtube.com###contents-container > .ytd-rich-shelf-renderer.style-scope
 youtube.com###content > .ytd-rich-section-renderer.style-scope
+
+! Remove "Ask AI"
+youtube.com##.you-chat-entrypoint-button.ytd-menu-renderer.style-scope.ytSpecButtonViewModelHost
+youtube.com##.ytVideoDescriptionYouchatSectionViewModelHost
